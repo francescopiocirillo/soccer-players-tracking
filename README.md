@@ -1,12 +1,12 @@
 # ⚽ Soccer Players Tracking
 
-=====================================================
-
 🚀 An end-to-end **computer vision pipeline** for **soccer player detection, multi-object tracking and ROI-based behavior analysis** from broadcast videos.
 
 Developed for the **Artificial Vision (MSc in Computer Engineering)** course at the **University of Salerno**, and evaluated on the **SoccerNet 2023 Tracking dataset** using **HOTA₀.₅** and **normalized MAE (nMAE)** metrics.
 
 > Demonstrates practical experience in deep learning, multi-object tracking, re-identification, camera motion compensation and performance-driven experimental design.
+
+![Tracked broadcast frame, SoccerNet Tracking 2023 test set](docs/soccer_tracking_card.png)
 
 * * *
 
@@ -58,11 +58,13 @@ The final pipeline consists of:
 
 ### 🔄 Processing Pipeline
 
-CodeVideo → YOLO Detection → Pitch Mask Filtering → Bot SORT Tracking  
-      → Tracking Output (.txt)  
+```text
+Video → YOLO Detection → Pitch Mask Filtering → Bot SORT Tracking
+      → Tracking Output (.txt)
       → ROI Counting → Behavior Output (.txt)
+```
 
-The final inference pipeline consumes **< 500MB RAM**, making it deployable on mid-range devices.
+The final inference pipeline consumes **< 500 MB VRAM**, making it deployable on mid-range devices.
 
 ---
 
@@ -114,11 +116,12 @@ The system was evaluated using the official simulator provided by the course (no
 ## 📂 Repository Structure
 
 ```
-Code📦 soccer-players-tracking  
+📦 soccer-players-tracking
 ├── 📁 docs  
 │   ├── 0 - Contest presentation.pdf  
 │   ├── 1 - Documentazione_Artificial_Vision_Cirillo_Fasolino.pdf  
-│   └── 2 - output_simulator.txt  
+│   ├── 2 - output_simulator.txt  
+│   └── soccer_tracking_card.png  
 │  
 ├── 📁 scripts  
 │   ├── 0 - dataset_download.py  
@@ -149,7 +152,7 @@ Code📦 soccer-players-tracking
 Scripts:
 
 * `dataset_conversion.ipynb`
-* `create_behaviour_gt.ipynb`
+* `create_behavior_gt.ipynb`
 
 ---
 
@@ -180,7 +183,7 @@ Notebook:
 
 Full pipeline available in:
 
-Codetracking_pipeline_inference_script.ipynb
+`tracking_pipeline_inference_script.ipynb`
 
 Outputs:
 
@@ -239,16 +242,9 @@ If you find it interesting, feel free to ⭐ the repository.
 📬 Contacts
 -----------
 
+Francesco Pio Cirillo — [@francescopio_c](https://x.com/francescopio_c)
+
 ✉️ Got feedback or want to contribute? Feel free to open an Issue or submit a Pull Request!
-
-* * *
-
-📈 SEO Tags
------------
-
-```
-Soccer Player Tracking, SoccerNet Tracking 2023, Multi-Object Tracking, MOT Computer Vision, YOLO12 Fine-Tuning, YOLO Soccer Detection, Bot SORT Tracker, ByteTrack Tracking, Player Re-Identification, ReID Computer Vision, Camera Motion Compensation, Optical Flow Tracking, Sports Video Analytics, Soccer Video Understanding, ROI Behavior Analysis, HOTA Metric, HOTA 0.5 Evaluation, Detection and Association Accuracy, Normalized MAE, PTBS Score, Deep Learning for Sports, Broadcast Video Analysis, Real-Time Object Tracking, Ultralytics YOLO, Computer Vision MSc Project, Artificial Vision Project, Python Computer Vision, Soccer Analytics AI, End-to-End Vision Pipeline, University of Salerno Project
-```
 
 * * *
 
